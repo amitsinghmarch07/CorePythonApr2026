@@ -1,6 +1,11 @@
-i
-love
-my
-family
-and 
-python
+sr_no,dscription,amount,dr_cr
+1,uber,20,dr
+2,salary,250000,cr
+3,enjoy,25000,dr
+4,study,4000,cr
+5,saving,100000,dr
+6,uber,20,dr
+7,salary,250000,cr
+8,enjoy,25000,dr
+9,study,4000,cr
+10,saving,100000,dr
